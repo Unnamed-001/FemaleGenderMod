@@ -1,0 +1,13 @@
+{
+  "itemGroup.femalegendermodfork": "Example Mod Tab",
+  "block.femalegendermodfork.example_block": "Example Block",
+  "item.femalegendermodfork.example_item": "Example Item",
+
+  "femalegendermodfork.configuration.title": "Female Gender Mod (Fork) Configs",
+  "femalegendermodfork.configuration.section.femalegendermodfork.common.toml": "Female Gender Mod (Fork) Configs",
+  "femalegendermodfork.configuration.section.femalegendermodfork.common.toml.title": "Female Gender Mod (Fork) Configs",
+  "femalegendermodfork.configuration.items": "Item List",
+  "femalegendermodfork.configuration.logDirtBlock": "Log Dirt Block",
+  "femalegendermodfork.configuration.magicNumberIntroduction": "Magic Number Text",
+  "femalegendermodfork.configuration.magicNumber": "Magic Number"
+}

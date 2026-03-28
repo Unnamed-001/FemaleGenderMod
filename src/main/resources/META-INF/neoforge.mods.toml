@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="femalegendermodfork"
+version="3.2.1"
+displayName="Female Gender Mod (Fork)"
+authors="Wildfire_Romeo"
+description='''
+NEOFORGE VERSION - The Female Gender Mod introduces extra player model customization options, including a unique feature.
+'''
+
+[[mixins]]
+config="femalegendermodfork.mixins.json"
+
+[[dependencies.femalegendermodfork]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.222,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.femalegendermodfork]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
